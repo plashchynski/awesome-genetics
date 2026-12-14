@@ -25,6 +25,7 @@ A curated list of awesome [personal genomics](https://en.wikipedia.org/wiki/Pers
 ## Health and traits
 ### Knowledge
 * [Genetics Home Reference](https://ghr.nlm.nih.gov/) — consumer-friendly information about the effects of genetic variation on human health
+* [What to do with your 23andMe or AncestryDNA raw data](https://indaga.ai/learn/23andme-ancestrydna-raw-data) — What a raw file holds, how to look up one marker, and what the file cannot show
 
 ### Online tools
 * [Codegen](https://codegen.eu/) — A free comprehensive health report using consumer DNA raw files.
@@ -42,7 +43,6 @@ A curated list of awesome [personal genomics](https://en.wikipedia.org/wiki/Pers
 
 ### Online tools
 * [GEDmatch](https://www.gedmatch.com/) — GEDmatch is a free online toolset to compare autosomal DNA data files
-* [DNA.Land](https://dna.land/) — The site offers a biogeographical analysis, imputation and a relative-matching feature
 * [David Pike's Tools](http://www.math.mun.ca/~dapike/FF23utils/) — Utilities for analysing raw DNA data (JS)
 * [Shared cM Project](https://dnapainter.com/tools/sharedcmv4) — Visualize relationship probabilities based on centimorgans
 
